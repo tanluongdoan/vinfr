@@ -1,0 +1,15 @@
+/*
+Theme Name: VinFruits
+Theme URI: https://vinfruits.com
+Description: Theme block tự code cho VinFruits — quà trái cây nhập khẩu cao cấp. Bỏ Elementor, nhẹ & nhanh, 100% tiếng Việt. Hiện thực hóa Claude Design System (green #00505f; Recoleta + Lora + Be Vietnam Pro + Dancing Script). Bám storefront.html + DESIGN-MODE.md.
+Author: VinFruits
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.9
+Requires PHP: 7.4
+Text Domain: vinfruits
+Tags: ecommerce, e-commerce, store, woocommerce, block-theme, full-site-editing
+*/
+
+/* Header theme bắt buộc. Toàn bộ visual nằm ở assets/css/vinfruits.css (enqueue trong functions.php)
+   + theme.json (token màu/typography/spacing). File này chỉ override nhỏ khi cần. */
